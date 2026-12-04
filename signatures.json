@@ -1,0 +1,59 @@
+{
+  "version": "2026.12.04.1",
+  "updated": "2026-12-04T22:00:00Z",
+  "source": "https://github.com/imhoffdo/ASC-BeetSight-Signatures",
+  "companies": [
+    { "id": "0x01AB", "vendor": "Meta Platforms", "product": "Ray-Ban Meta", "hasCamera": true, "tier": "high" },
+    { "id": "0x058E", "vendor": "Meta Platforms Tech", "product": "Ray-Ban Meta / Quest", "hasCamera": true, "tier": "high" },
+    { "id": "0x0D53", "vendor": "Luxottica Group", "product": "Ray-Ban / Oakley Meta", "hasCamera": true, "tier": "high" },
+    { "id": "0x03C2", "vendor": "Snap Inc.", "product": "Snap Spectacles", "hasCamera": true, "tier": "high" },
+    { "id": "0x060C", "vendor": "Vuzix Corporation", "product": "Vuzix Smart Glasses", "hasCamera": true, "tier": "high" },
+    { "id": "0x00E0", "vendor": "Google", "product": "Google Glass / XR", "hasCamera": true, "tier": "medium" },
+    { "id": "0x018E", "vendor": "Google", "product": "Google Glass EE2", "hasCamera": true, "tier": "medium" },
+    { "id": "0x0BC6", "vendor": "TCL Communication", "product": "RayNeo AR Glasses", "hasCamera": true, "tier": "medium" },
+    { "id": "0x012D", "vendor": "Sony Corporation", "product": "Sony SmartEyeglass", "hasCamera": true, "tier": "medium" },
+    { "id": "0x0040", "vendor": "Seiko Epson", "product": "Epson Moverio", "hasCamera": true, "tier": "medium" },
+    { "id": "0x03AB", "vendor": "Meizu Technology", "product": "MYVU AR Glasses", "hasCamera": true, "tier": "medium" },
+    { "id": "0x041F", "vendor": "Kopin Corporation", "product": "Solos AirGo", "hasCamera": false, "tier": "medium" },
+    { "id": "0x0562", "vendor": "Thalmic Labs", "product": "North Focals", "hasCamera": false, "tier": "medium" },
+    { "id": "0x004C", "vendor": "Apple", "product": "Vision Pro / Apple", "hasCamera": true, "tier": "low" },
+    { "id": "0x038F", "vendor": "Xiaomi", "product": "Xiaomi Smart Glasses", "hasCamera": true, "tier": "low" },
+    { "id": "0x079A", "vendor": "Oppo", "product": "Oppo Air Glass", "hasCamera": false, "tier": "low" },
+    { "id": "0x027D", "vendor": "Huawei", "product": "Huawei Eyewear", "hasCamera": false, "tier": "low" },
+    { "id": "0x0075", "vendor": "Samsung", "product": "Samsung XR", "hasCamera": true, "tier": "low" },
+    { "id": "0x0171", "vendor": "Amazon", "product": "Echo Frames", "hasCamera": false, "tier": "low" },
+    { "id": "0x009E", "vendor": "Bose", "product": "Bose Frames", "hasCamera": false, "tier": "low" },
+    { "id": "0x0528", "vendor": "Lenovo", "product": "ThinkReality", "hasCamera": true, "tier": "low" },
+    { "id": "0x009F", "vendor": "HTC", "product": "VIVE Flow / XR", "hasCamera": true, "tier": "low" },
+    { "id": "0x0664", "vendor": "ByteDance", "product": "Pico XR", "hasCamera": true, "tier": "low" },
+    { "id": "0x05A7", "vendor": "Razer", "product": "Razer Anzu", "hasCamera": false, "tier": "low" },
+    { "id": "0x0897", "vendor": "Fauna Audio", "product": "Fauna Audio Glasses", "hasCamera": false, "tier": "low" }
+  ],
+  "serviceUuids": [
+    { "uuid16": "0xFD5F", "vendor": "Meta Platforms", "product": "Meta Smart Glasses Service" }
+  ],
+  "nameKeywords": [
+    { "keyword": "rayban", "product": "Ray-Ban Smart Glasses", "hasCamera": true },
+    { "keyword": "ray-ban", "product": "Ray-Ban Smart Glasses", "hasCamera": true },
+    { "keyword": "rb meta", "product": "Ray-Ban Meta", "hasCamera": true },
+    { "keyword": "spectacles", "product": "Snap Spectacles", "hasCamera": true },
+    { "keyword": "vuzix", "product": "Vuzix Smart Glasses", "hasCamera": true },
+    { "keyword": "rayneo", "product": "TCL RayNeo", "hasCamera": true },
+    { "keyword": "xreal", "product": "XREAL AR Glasses", "hasCamera": false },
+    { "keyword": "nreal", "product": "XREAL AR Glasses", "hasCamera": false },
+    { "keyword": "rokid", "product": "Rokid AR Glasses", "hasCamera": false },
+    { "keyword": "viture", "product": "VITURE XR Glasses", "hasCamera": false },
+    { "keyword": "moverio", "product": "Epson Moverio", "hasCamera": true },
+    { "keyword": "even g1", "product": "Even Realities G1", "hasCamera": false },
+    { "keyword": "solos", "product": "Solos AirGo", "hasCamera": false },
+    { "keyword": "echo frame", "product": "Amazon Echo Frames", "hasCamera": false },
+    { "keyword": "bose frame", "product": "Bose Frames", "hasCamera": false }
+  ],
+  "ouis": [
+    { "prefix": "48:05:E2", "vendor": "Meta / Luxottica" },
+    { "prefix": "7C:2A:9E", "vendor": "Meta Platforms" },
+    { "prefix": "D4:D6:59", "vendor": "Meta Platforms" },
+    { "prefix": "00:1A:7D", "vendor": "Luxottica" },
+    { "prefix": "38:01:95", "vendor": "Snap Inc." }
+  ]
+}
